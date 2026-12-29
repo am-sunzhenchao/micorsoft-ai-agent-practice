@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 
 PROMPT = "In one sentence, what do you think about skateboarding?"

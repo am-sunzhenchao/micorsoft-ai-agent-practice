@@ -4,7 +4,7 @@ from pathlib import Path
 # 将项目根目录加入 sys.path，方便复用根目录下的 utils（其它目录脚本同理）
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 from utils.text_similarity import TextSimilarityUtil
 
 # Prompt

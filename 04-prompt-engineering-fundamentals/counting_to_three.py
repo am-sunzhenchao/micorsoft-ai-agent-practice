@@ -1,6 +1,6 @@
 import re
 
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # Prompt - this is the only field you should change
 PROMPT = "[Replace this text]"

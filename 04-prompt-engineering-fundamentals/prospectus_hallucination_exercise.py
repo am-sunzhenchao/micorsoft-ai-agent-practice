@@ -1,6 +1,6 @@
 import re
 
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # Prompt
 PROMPT = """From December 2018 to December 2022, by what amount did Matterport's subscribers grow?

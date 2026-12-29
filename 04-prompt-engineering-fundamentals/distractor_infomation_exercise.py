@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # Prompt
 PROMPT = """What was Matterport's subscriber base on the precise date of May 31, 2020?

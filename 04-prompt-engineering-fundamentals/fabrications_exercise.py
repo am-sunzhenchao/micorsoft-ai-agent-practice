@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 ## Set the text for simple prompt or primary content
 ## Prompt shows a template format with text in it - add cues, commands etc if needed

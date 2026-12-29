@@ -1,6 +1,6 @@
 import re
 
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # Prompt template with a placeholder for the variable content
 PROMPT = """These categories names are the following four:

@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # Prompt
 PROMPT = "Write an ode to a fabulous student who has just completed a course on prompt engineering, in the form of a sonnet."

@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # Prompt
 PROMPT = "Who is the heaviest hippo of all time? only give me the name."

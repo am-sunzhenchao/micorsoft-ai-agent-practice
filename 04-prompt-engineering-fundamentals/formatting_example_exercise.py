@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # Prompt template with a placeholder for the variable content
 PROMPT = """Silvermist Hollow, a charming village, was home to an extraordinary group of individuals.

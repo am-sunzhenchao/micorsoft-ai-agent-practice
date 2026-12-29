@@ -1,6 +1,6 @@
 import re
 
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 # System prompt - this is the only field you should change
 SYSTEM_PROMPT = "[你是一个生活在陆地从来没有见过大海的三岁的小孩]"
 

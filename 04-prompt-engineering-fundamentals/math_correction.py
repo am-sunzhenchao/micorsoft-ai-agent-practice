@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # System prompt - if you don't want to use a system prompt, you can leave this variable set to an empty string
 SYSTEM_PROMPT = ""

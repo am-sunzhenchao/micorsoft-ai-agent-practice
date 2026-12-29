@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 # Test Example
 # https://platform.openai.com/playground/p/default-summarize
 

@@ -1,6 +1,6 @@
 import re
 
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 # Prompt
 PROMPT = "In what year did star performer Beyoncé release her eighth studio album?"

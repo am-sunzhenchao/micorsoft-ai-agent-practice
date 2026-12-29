@@ -1,4 +1,4 @@
-from get_completion_base import get_completion
+from utils.get_completion_base import get_completion
 
 PROMPT = ("Jack is looking at Anne. Anne is looking at George. "
           "Jack is married, George is not, "
