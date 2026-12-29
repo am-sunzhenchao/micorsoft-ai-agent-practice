@@ -22,7 +22,7 @@ client = OpenAI(
 )
 
 
-def get_completion(input_prompt: str, system_prompt="", max_output_tokens=16000, prefill=""):
+def get_completion(input_prompt: str, system_prompt="", max_output_tokens=16000, prefill="", temperature=0.7):
     messages = []
     if system_prompt:
         messages.append({"role": "system", "content": system_prompt})
@@ -37,6 +37,7 @@ def get_completion(input_prompt: str, system_prompt="", max_output_tokens=16000,
         model=deployment,
         max_output_tokens=max_output_tokens,
         input=messages,
+        temperature=temperature,
         store=False,
     )
     elapsed = time.perf_counter() - start
